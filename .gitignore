@@ -1,0 +1,10 @@
+build/
+out/
+dist/
+.vs/
+.vscode/
+.ghidra-proj/
+*.log
+*.user
+*.pdb
+*.ilk
